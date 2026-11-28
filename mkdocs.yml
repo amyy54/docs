@@ -6,6 +6,19 @@ theme:
   fit_to_height: true
   css_location: !ENV [CSS_LOCATION, /css]
   js_location: !ENV [JS_LOCATION, /js]
+  frontpage_quotes:
+    - "On a completely different note... can I have another piece of cake?"
+    - "Step 2: World Domination"
+    - "It is foolish to run the risk of going mad for vanity's sake"
+    - "Everything is improvised"
+    - "and a smile"
+    - "de juger, c'est facile, surtout quand on n'y a pas goûté"
+    - "Just be a rock"
+    - "And everyone is alive, somewhere in time"
+    - "The only roads are cul-de-sacs"
+    - "Sing with me a song of conquest and fate"
+    - "Kiss me properly and pull me apart"
+    - "Kiss your perfect day goodbye"
 
 extra:
   static_location: !ENV [STATIC_LOCATION, /static]
